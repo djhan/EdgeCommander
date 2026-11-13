@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/EdgeThumbnail-primary.dia",
+    "emit-module-dependencies" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/EdgeThumbnail-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/EdgeThumbnail-primary-emit-module.dia",
+    "pch" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/EdgeThumbnail-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/EdgeThumbnail-primary.swiftdeps"
+  },
+  "/Users/djhan/repos/EdgeView/EdgeView/EdgeThumbnail/ThumbnailProvider.swift" : {
+    "const-values" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/ThumbnailProvider.swiftconstvalues",
+    "dependencies" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/ThumbnailProvider.d",
+    "diagnostics" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/ThumbnailProvider.dia",
+    "index-unit-output-path" : "/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/ThumbnailProvider.o",
+    "llvm-bc" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/ThumbnailProvider.bc",
+    "object" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/ThumbnailProvider.o",
+    "swift-dependencies" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/ThumbnailProvider.swiftdeps",
+    "swiftmodule" : "/Users/djhan/repos/EdgeView/EdgeView/build/EdgeView.build/Debug/EdgeThumbnail.build/Objects-normal/arm64/ThumbnailProvider~partial.swiftmodule"
+  }
+}
